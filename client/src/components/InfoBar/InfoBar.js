@@ -5,7 +5,7 @@ import closeIcon from '../../icons/closeIcon.png';
 import onlineIcon from '../../icons/onlineIcon.png';
 
 const InfoBar = ({room}) => (
-    <div className="InfoBar">
+    <div className="infoBar">
         <div className="leftInnerContainer">
             <img className="onlineIcon"src ={onlineIcon} alt = "online"/>
             <h3>{room}</h3>
